@@ -979,6 +979,11 @@ e.g.:
 
 ## Drawing commands
 
+libass accepts decimal coordinates in vector drawings and in the vector form
+of \\clip (for example, `m 10.5 20 l 35.5 20`). Support in other renderers is
+not guaranteed; use integer coordinates when you cannot test your target
+renderer.
+
 These commands should appear either in a \\clip tag (vectorial overload) or
 between \\p# and \\p0, outside override blocks.  For example (taken straight
 from the ASS specs):
